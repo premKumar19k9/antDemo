@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project basedir="." name="Antproject" default="default">
+	<record name="build.log" loglevel="debug" append="false" />
+		<property name="source.dir" value="."/>
+		<property name="doc.dir" value="./docdir"/>
+		<target name="default">
+			<delete dir="${doc.dir}"/>
+			<javadoc sourcepath="${source.dir}" destdir="${doc.dir}">
+				<fileset dir="."/>
+				<doctitle> <![CDATA[<h1>Test</h1>]]> </doctitle>
+				<bottom> <![CDATA[<i>copyright &#169; 200 Dummy Corp. All Right Reserved</i>]]> </bottom>
+			</javadoc>
+		</target>
+	</project>

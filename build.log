@@ -1,0 +1,249 @@
+<<< TASK FINISHED -- org.apache.tools.ant.UnknownElement@68be2bc2
+>>> TASK STARTED -- org.apache.tools.ant.UnknownElement@28feb3fa
+--- MESSAGE LOGGED
+Setting project property: source.dir -> .
+<<< TASK FINISHED -- org.apache.tools.ant.UnknownElement@28feb3fa
+>>> TASK STARTED -- org.apache.tools.ant.UnknownElement@1d057a39
+--- MESSAGE LOGGED
+Setting project property: doc.dir -> ./docdir
+<<< TASK FINISHED -- org.apache.tools.ant.UnknownElement@1d057a39
+--- MESSAGE LOGGED
+Setting ro project property: ant.project.invoked-targets -> default
+--- MESSAGE LOGGED
+Attempting to create object of type org.apache.tools.ant.helper.DefaultExecutor
+--- MESSAGE LOGGED
+Adding reference: ant.executor
+--- MESSAGE LOGGED
+Build sequence for target(s) `default' is [default]
+--- MESSAGE LOGGED
+Complete build sequence is [default, ]
+>> TARGET STARTED -- default
+
+default:
+>>> TASK STARTED -- org.apache.tools.ant.UnknownElement@3ffc5af1
+--- MESSAGE LOGGED
+   [delete] Deleting directory D:\Software\ProgramSources\antDemo\docdir
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\allclasses-index.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\allpackages-index.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\element-list
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\help-doc.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\index-all.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\index.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\JavaComments.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\legal\COPYRIGHT
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\legal\dejavufonts.md
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\legal\jquery.md
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\legal\jqueryUI.md
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\legal\LICENSE
+--- MESSAGE LOGGED
+   [delete] Deleting directory D:\Software\ProgramSources\antDemo\docdir\legal
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\member-search-index.js
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\module-search-index.js
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\overview-tree.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\package-search-index.js
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\package-summary.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\package-tree.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\copy.svg
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\dejavu.css
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSans-Bold.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSans-Bold.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSans-BoldOblique.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSans-BoldOblique.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSans-Oblique.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSans-Oblique.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSans.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSans.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSansMono-Bold.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSansMono-Bold.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSansMono-BoldOblique.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSansMono-BoldOblique.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSansMono-Oblique.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSansMono-Oblique.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSansMono.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSansMono.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSerif-Bold.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSerif-Bold.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSerif-BoldItalic.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSerif-BoldItalic.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSerif-Italic.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSerif-Italic.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSerif.woff
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts\DejaVuLGCSerif.woff2
+--- MESSAGE LOGGED
+   [delete] Deleting directory D:\Software\ProgramSources\antDemo\docdir\resource-files\fonts
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\glass.png
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\jquery-ui.min.css
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\link.svg
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\stylesheet.css
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\resource-files\x.png
+--- MESSAGE LOGGED
+   [delete] Deleting directory D:\Software\ProgramSources\antDemo\docdir\resource-files
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\script-files\jquery-3.7.1.min.js
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\script-files\jquery-ui.min.js
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\script-files\script.js
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\script-files\search-page.js
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\script-files\search.js
+--- MESSAGE LOGGED
+   [delete] Deleting directory D:\Software\ProgramSources\antDemo\docdir\script-files
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\search.html
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\tag-search-index.js
+--- MESSAGE LOGGED
+   [delete] Deleting D:\Software\ProgramSources\antDemo\docdir\type-search-index.js
+--- MESSAGE LOGGED
+   [delete] Deleting directory D:\Software\ProgramSources\antDemo\docdir
+<<< TASK FINISHED -- org.apache.tools.ant.UnknownElement@3ffc5af1
+>>> TASK STARTED -- org.apache.tools.ant.UnknownElement@7c29daf3
+--- MESSAGE LOGGED
+  [javadoc] scanning D:\Software\ProgramSources\antDemo for packages.
+--- MESSAGE LOGGED
+dirset: Setup scanner in dir D:\Software\ProgramSources\antDemo with patternSet{ includes: [**] excludes: [] }
+--- MESSAGE LOGGED
+  [javadoc] D:\Software\ProgramSources\antDemo contains source files in the default package, you must specify them as source files not packages.
+--- MESSAGE LOGGED
+  [javadoc] D:\Software\ProgramSources\antDemo doesn't contain any packages, dropping it.
+--- MESSAGE LOGGED
+fileset: Setup scanner in dir D:\Software\ProgramSources\antDemo with patternSet{ includes: [**/*.java] excludes: [] }
+--- MESSAGE LOGGED
+  [javadoc] Generating Javadoc
+--- MESSAGE LOGGED
+  [javadoc] Executing 'D:\Software\ProgramLibraries\Java24\bin\javadoc.exe' with arguments:
+'-d'
+'D:\Software\ProgramSources\antDemo\docdir'
+'-doctitle'
+' <h1>Test</h1> '
+'-bottom'
+' <i>copyright &#169; 200 Dummy Corp. All Right Reserved</i> '
+'-classpath'
+'D:\Software\ProgramLibraries\ApacheAnt\lib\ant-launcher.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-antlr.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-bcel.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-bsf.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-log4j.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-oro.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-regexp.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-resolver.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-xalan2.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-commons-logging.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-commons-net.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-imageio.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jai.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jakartamail.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-javamail.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jdepend.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jmf.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jsch.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-junit.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-junit4.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-junitlauncher.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-netrexx.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-swing.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-testutil.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-xz.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant.jar'
+'-version'
+'-author'
+'-sourcepath'
+'D:\Software\ProgramSources\antDemo'
+'D:\Software\ProgramSources\antDemo\JavaComments.java'
+
+The ' characters around the executable and arguments are
+not part of the command.
+--- MESSAGE LOGGED
+  [javadoc] Javadoc execution
+--- MESSAGE LOGGED
+Execute:Java13CommandLauncher: Executing 'D:\Software\ProgramLibraries\Java24\bin\javadoc.exe' with arguments:
+'-d'
+'D:\Software\ProgramSources\antDemo\docdir'
+'-doctitle'
+' <h1>Test</h1> '
+'-bottom'
+' <i>copyright &#169; 200 Dummy Corp. All Right Reserved</i> '
+'-classpath'
+'D:\Software\ProgramLibraries\ApacheAnt\lib\ant-launcher.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-antlr.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-bcel.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-bsf.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-log4j.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-oro.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-regexp.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-resolver.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-apache-xalan2.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-commons-logging.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-commons-net.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-imageio.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jai.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jakartamail.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-javamail.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jdepend.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jmf.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-jsch.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-junit.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-junit4.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-junitlauncher.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-netrexx.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-swing.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-testutil.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant-xz.jar;D:\Software\ProgramLibraries\ApacheAnt\lib\ant.jar'
+'-version'
+'-author'
+'-sourcepath'
+'D:\Software\ProgramSources\antDemo'
+'D:\Software\ProgramSources\antDemo\JavaComments.java'
+
+The ' characters around the executable and arguments are
+not part of the command.
+--- MESSAGE LOGGED
+  [javadoc] Loading source file D:\Software\ProgramSources\antDemo\JavaComments.java...
+--- MESSAGE LOGGED
+  [javadoc] Constructing Javadoc information...
+--- MESSAGE LOGGED
+  [javadoc] Creating destination directory: "D:\Software\ProgramSources\antDemo\docdir\"
+--- MESSAGE LOGGED
+  [javadoc] Building index for all the packages and classes...
+--- MESSAGE LOGGED
+  [javadoc] Standard Doclet version 24.0.2+12-54
+--- MESSAGE LOGGED
+  [javadoc] Building tree for all the packages and classes...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\JavaComments.html...
+--- MESSAGE LOGGED
+  [javadoc] D:\Software\ProgramSources\antDemo\JavaComments.java:4: warning: use of default constructor, which does not provide a comment
+--- MESSAGE LOGGED
+  [javadoc] public class JavaComments {
+--- MESSAGE LOGGED
+  [javadoc]        ^
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\package-summary.html...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\package-tree.html...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\overview-tree.html...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\allclasses-index.html...
+--- MESSAGE LOGGED
+  [javadoc] Building index for all classes...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\allpackages-index.html...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\index-all.html...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\search.html...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\index.html...
+--- MESSAGE LOGGED
+  [javadoc] Generating D:\Software\ProgramSources\antDemo\docdir\help-doc.html...
+--- MESSAGE LOGGED
+  [javadoc] 1 warning
+<<< TASK FINISHED -- org.apache.tools.ant.UnknownElement@7c29daf3
+<< TARGET FINISHED -- default
+default:  duration 0 seconds
+< BUILD FINISHED
+
+BUILD SUCCESSFUL
